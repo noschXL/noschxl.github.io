@@ -121,7 +121,7 @@ checkbox.addEventListener("change", () => {
 
 # Posts: 
 
- - [Decrypting a Malware](/docs/Malware-analysis.md#malware-analysis)
+ - [Reversing java malware](/docs/Malware-analysis.md#malware-analysis)
 
 # Social:
  - 
